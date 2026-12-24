@@ -1,12 +1,19 @@
 {
-  "name": "fablo-website",
+  "name": "fablo",
   "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "start": "tsc && python3 -m http.server 8000",
-    "build": "tsc",
-    "watch": "tsc --watch"
+    "dev": "npm run dev -w @fablo/web",
+    "build": "npm run build --workspaces --if-present",
+    "preview": "npm run preview -w @fablo/web",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
   },
-  "devDependencies": {
-    "typescript": "^5.6.0"
+  "engines": {
+    "node": ">=20"
   }
 }

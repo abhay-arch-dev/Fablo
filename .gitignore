@@ -1,5 +1,15 @@
 .DS_Store
-# Originals, superseded by index.html and assets/
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+# Originals, superseded by apps/web
 fablo_website_with_real_packaging-1*.html
 WhatsApp Video*.mp4
-node_modules/
+# Secrets / local env
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
