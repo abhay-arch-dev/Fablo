@@ -9,8 +9,11 @@ export function Film() {
   const filmRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    // React's server render omits the `muted` attribute and hydration doesn't patch it, so set
+    // the property directly; browsers only allow autoplay for muted video.
+    if (videoRef.current) videoRef.current.muted = true;
     if (!prefersReducedMotion) play();
-  }, [play]);
+  }, [videoRef, play]);
 
   useEffect(() => {
     const film = filmRef.current;
@@ -38,6 +41,7 @@ export function Film() {
         src={asset('assets/video/fablo-background.mp4')}
         poster={asset('assets/images/video-poster.jpg')}
         muted
+        suppressHydrationWarning
         loop
         playsInline
         preload="auto"

@@ -41,3 +41,9 @@ All text, links and WhatsApp messages live in
 `.github/workflows/deploy.yml` builds `apps/web` and publishes `apps/web/dist` to GitHub Pages on every
 push to `main`, after `npm audit`, lint, tests and build pass (pull requests run the same checks without deploying).
 Dependabot (`.github/dependabot.yml`) keeps npm packages and the pinned action SHAs up to date. In the repository settings, set **Pages → Source** to **GitHub Actions**.
+
+## SEO
+
+- `npm run build` pre-renders the page to static HTML (`apps/web/src/entry-server.tsx` + `apps/web/scripts/prerender.mjs`), so crawlers see the full content without running JavaScript; the browser then hydrates it.
+- Title, description, canonical URL, Open Graph tags and schema.org JSON-LD (Organization, WebSite) are generated from `content.json` in `apps/web/vite.config.ts`.
+- `apps/web/public/` holds `robots.txt`, `sitemap.xml` (its `lastmod` is stamped at build time), `site.webmanifest` and `404.html`.
