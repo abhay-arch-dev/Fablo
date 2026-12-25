@@ -1,0 +1,12 @@
+{
+  "name": "FABLO Roasted Makhana",
+  "short_name": "FABLO",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f8f5ee",
+  "theme_color": "#101d3b",
+  "icons": [
+    { "src": "/assets/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/images/fablo-logo.png", "sizes": "256x256", "type": "image/png" }
+  ]
+}
