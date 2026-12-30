@@ -6,4 +6,24 @@
     <image:image><image:loc>https://fablofoods.com/assets/images/cream-onion.jpg</image:loc></image:image>
     <image:image><image:loc>https://fablofoods.com/assets/images/salt-pepper.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://fablofoods.com/privacy-policy/</loc>
+    <lastmod>%LASTMOD%</lastmod>
+  </url>
+  <url>
+    <loc>https://fablofoods.com/terms-and-conditions/</loc>
+    <lastmod>%LASTMOD%</lastmod>
+  </url>
+  <url>
+    <loc>https://fablofoods.com/refund-and-cancellation-policy/</loc>
+    <lastmod>%LASTMOD%</lastmod>
+  </url>
+  <url>
+    <loc>https://fablofoods.com/shipping-policy/</loc>
+    <lastmod>%LASTMOD%</lastmod>
+  </url>
+  <url>
+    <loc>https://fablofoods.com/cookie-policy/</loc>
+    <lastmod>%LASTMOD%</lastmod>
+  </url>
 </urlset>

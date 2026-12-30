@@ -1,0 +1,448 @@
+{
+  "company": {
+    "brand": "FABLO Foods",
+    "legalName": "Caramov Consumer Products",
+    "businessType": "Proprietorship",
+    "addressLines": [
+      "H. No. 286, Chandramani Marg,",
+      "Kukde Layout, Nagpur,",
+      "Maharashtra – 440027, India."
+    ],
+    "postalAddress": {
+      "street": "H. No. 286, Chandramani Marg, Kukde Layout",
+      "city": "Nagpur",
+      "region": "Maharashtra",
+      "postalCode": "440027",
+      "country": "IN"
+    },
+    "manufacturer": "NEWNEST FOODTECH PRIVATE LIMITED",
+    "email": "wecare@fablofoods.com",
+    "phone": "6559553366",
+    "website": "fablofoods.com",
+    "dispatch": "1–2 business days",
+    "grievanceOfficer": {
+      "heading": "Grievance Officer",
+      "name": "Monit P. Gawande",
+      "designation": "Grievance Officer",
+      "note": "We acknowledge complaints within 48 hours and aim to resolve them within one month."
+    }
+  },
+  "ui": {
+    "backHome": "← Back to FABLO",
+    "effectivePrefix": "Effective date:",
+    "operatedBy": "Operated by {legalName}",
+    "contactHeading": "Contact us",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "addressLabel": "Address",
+    "otherPolicies": "Other policies",
+    "footerHeading": "Legal",
+    "registeredOffice": "Registered office:",
+    "manufacturedBy": "Manufactured by"
+  },
+  "effectiveDate": "24 December 2026",
+  "pages": [
+    {
+      "key": "privacy",
+      "slug": "privacy-policy",
+      "navLabel": "Privacy Policy",
+      "title": "Privacy Policy",
+      "metaDescription": "How FABLO Foods (Caramov Consumer Products) collects, uses and protects your personal information.",
+      "intro": [
+        "At {brand}, operated by {legalName} (\"FABLO\", \"we\", \"our\" or \"us\"), we respect your privacy and are committed to protecting your personal information.",
+        "This Privacy Policy explains how we collect, use, store and protect information when you visit {website} or purchase our products."
+      ],
+      "sections": [
+        {
+          "heading": "Information we collect",
+          "body": [
+            "When you interact with our website, we may collect:",
+            {
+              "list": [
+                "Name and contact information.",
+                "Mobile number and email address.",
+                "Billing and delivery addresses.",
+                "Order details and purchase history.",
+                "Payment transaction information and payment status.",
+                "Website usage information, cookies and device information."
+              ]
+            },
+            "We do not intend to collect unnecessary personal information."
+          ]
+        },
+        {
+          "heading": "How we use your information",
+          "body": [
+            "We use your information to:",
+            {
+              "list": [
+                "Process and deliver orders.",
+                "Communicate order confirmations and delivery updates.",
+                "Respond to customer enquiries.",
+                "Process eligible refunds and cancellations.",
+                "Improve our products, services and website.",
+                "Send promotional communications where you have consented.",
+                "Prevent fraud and comply with applicable laws."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Payment information",
+          "body": [
+            "Payments are processed through third-party payment service providers.",
+            "FABLO does not intend to store complete card numbers, CVV numbers or sensitive payment credentials on its own servers.",
+            "Payment providers process such information according to their respective privacy and security policies."
+          ]
+        },
+        {
+          "heading": "Sharing of information",
+          "body": [
+            "We may share necessary information with:",
+            {
+              "list": [
+                "Delivery and logistics partners.",
+                "Payment gateway providers.",
+                "Website hosting and technology service providers.",
+                "Customer support service providers.",
+                "Government authorities where legally required."
+              ]
+            },
+            "We do not sell customers' personal information to third parties."
+          ]
+        },
+        {
+          "heading": "Cookies",
+          "body": [
+            "Our website may use cookies and similar technologies to improve browsing experience, remember preferences and understand website usage.",
+            "You can manage cookies through your browser settings. Disabling certain cookies may affect website functionality.",
+            "For details of the cookies we currently use, see our Cookie Policy."
+          ]
+        },
+        {
+          "heading": "Data security and retention",
+          "body": [
+            "We take reasonable technical and organisational measures to protect customer information from unauthorised access, disclosure, alteration or destruction.",
+            "We retain personal information only for as long as necessary for the purposes described above or as required by applicable law."
+          ]
+        },
+        {
+          "heading": "Your rights",
+          "body": [
+            "Subject to applicable law, you may request access to, correction of or deletion of your personal information, or withdraw consent where processing is based on consent.",
+            "To make a request, contact us using the details below."
+          ]
+        },
+        {
+          "heading": "Children's privacy",
+          "body": [
+            "Our website is intended for use by adults making purchases. We do not knowingly seek to collect personal information directly from children without appropriate authorisation."
+          ]
+        },
+        {
+          "heading": "Changes to this policy",
+          "body": [
+            "We may update this Privacy Policy from time to time. Changes will be published on this page."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "slug": "terms-and-conditions",
+      "navLabel": "Terms & Conditions",
+      "title": "Terms & Conditions",
+      "metaDescription": "Terms and conditions for ordering FABLO roasted makhana from fablofoods.com.",
+      "intro": [
+        "Welcome to {brand}. By accessing or purchasing from {website}, you agree to these Terms & Conditions."
+      ],
+      "sections": [
+        {
+          "heading": "Business information",
+          "body": [
+            "{brand} is a consumer food brand operated by {legalName}, a proprietorship based in Nagpur, Maharashtra, India."
+          ]
+        },
+        {
+          "heading": "Products and descriptions",
+          "body": [
+            "We make reasonable efforts to ensure that product descriptions, photographs, ingredients, nutritional information and prices are accurate.",
+            "Actual product appearance may vary slightly due to packaging and manufacturing variations.",
+            "Customers should refer to the physical product label for ingredient, allergen, nutritional, storage and other mandatory food information."
+          ]
+        },
+        {
+          "heading": "Pricing and payments",
+          "body": [
+            {
+              "list": [
+                "All prices are displayed in Indian Rupees (INR).",
+                "The applicable MRP is printed on the product packaging.",
+                "Shipping charges, if applicable, will be displayed before checkout.",
+                "Orders are subject to successful payment confirmation."
+              ]
+            },
+            "We reserve the right to correct genuine pricing or listing errors, subject to applicable consumer laws."
+          ]
+        },
+        {
+          "heading": "Order acceptance",
+          "body": [
+            "An order confirmation does not necessarily mean that the order has been dispatched.",
+            "We reserve the right to cancel an order in exceptional circumstances, including stock unavailability, suspected fraudulent transactions or genuine technical errors. Any payment received for a cancelled order will be refunded through the appropriate payment channel."
+          ]
+        },
+        {
+          "heading": "Shipping and delivery",
+          "body": [
+            "Orders are generally dispatched within {dispatch} after successful confirmation.",
+            "Delivery timelines depend on the delivery location and logistics partner. See our Shipping Policy for details."
+          ]
+        },
+        {
+          "heading": "Cancellation and refunds",
+          "body": [
+            "Customers may request cancellation before dispatch.",
+            "Refunds or replacements for damaged, defective, expired or incorrect products will be handled according to our Refund & Cancellation Policy.",
+            "Nothing in this policy limits any consumer rights available under applicable law."
+          ]
+        },
+        {
+          "heading": "Intellectual property",
+          "body": [
+            "All content on {website}, including the FABLO name, logo, product designs, photographs, graphics and written material, belongs to or is lawfully used by {legalName}.",
+            "Reproduction or commercial use without prior written permission is prohibited."
+          ]
+        },
+        {
+          "heading": "Limitation of liability",
+          "body": [
+            "To the extent permitted by applicable law, FABLO shall not be liable for indirect losses arising from temporary website interruptions or circumstances beyond reasonable control.",
+            "Nothing in these Terms excludes liability that cannot legally be excluded."
+          ]
+        },
+        {
+          "heading": "Governing law",
+          "body": [
+            "These Terms shall be governed by the laws of India.",
+            "Any disputes shall be subject to the jurisdiction of competent courts in Nagpur, Maharashtra, subject to applicable law."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "slug": "refund-and-cancellation-policy",
+      "navLabel": "Refund & Cancellation",
+      "title": "Refund & Cancellation Policy",
+      "metaDescription": "FABLO Foods refund, replacement and cancellation policy for damaged, defective, expired or incorrect products.",
+      "intro": [
+        "At {brand}, we take product quality and customer satisfaction seriously.",
+        "As we sell packaged food products, we follow a quality-focused return and refund policy."
+      ],
+      "sections": [
+        {
+          "heading": "Return eligibility",
+          "body": [
+            "Returns or refunds may be considered in the following situations:",
+            {
+              "list": [
+                "Product received in a damaged condition.",
+                "Product received in a defective or tampered condition.",
+                "Product received past its expiry or best-before date.",
+                "Incorrect product or flavour delivered.",
+                "Product substantially different from what was ordered."
+              ]
+            },
+            "Opened food products cannot ordinarily be returned for change of mind or preference. This does not affect statutory consumer rights."
+          ]
+        },
+        {
+          "heading": "Reporting a problem",
+          "body": [
+            "Please contact us within 48 hours of receiving your order and provide:",
+            {
+              "list": [
+                "Order ID.",
+                "Description of the issue.",
+                "Clear photographs or video of the product.",
+                "Photographs of the packaging and shipping label, where relevant."
+              ]
+            },
+            "Our team will review the complaint and communicate the next steps."
+          ]
+        },
+        {
+          "heading": "Refund process",
+          "body": [
+            "Once a complaint is verified and approved, FABLO may offer:",
+            {
+              "list": [
+                "A replacement product.",
+                "A full refund.",
+                "Another appropriate resolution agreed with the customer."
+              ]
+            },
+            "Approved refunds will generally be processed to the original payment method.",
+            "The time taken for the refund to reflect depends on the payment provider and banking institution."
+          ]
+        },
+        {
+          "heading": "Cancellation policy",
+          "body": [
+            "Customers may request cancellation before their order is dispatched.",
+            "Once an order has been dispatched, cancellation may no longer be possible. However, applicable consumer rights and remedies remain unaffected.",
+            "We do not impose cancellation charges contrary to applicable law."
+          ]
+        },
+        {
+          "heading": "Non-returnable situations",
+          "body": [
+            "Ordinarily, refunds or returns will not be provided for:",
+            {
+              "list": [
+                "Change of mind.",
+                "Personal taste preferences.",
+                "Incorrect delivery information provided by the customer.",
+                "Improper storage or handling after delivery."
+              ]
+            },
+            "These exclusions do not apply where a refund, replacement or other remedy is required by law."
+          ]
+        },
+        {
+          "heading": "Contact for refunds",
+          "body": [
+            "Please mention your order ID in all communications."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shipping",
+      "slug": "shipping-policy",
+      "navLabel": "Shipping Policy",
+      "title": "Shipping Policy",
+      "metaDescription": "FABLO Foods shipping policy: dispatch in 1–2 business days, delivery across India, charges and order tracking.",
+      "intro": [
+        "{brand} aims to deliver fresh, properly packed products to customers across India."
+      ],
+      "sections": [
+        {
+          "heading": "Order processing",
+          "body": [
+            "Orders are generally processed and dispatched within {dispatch} after successful payment confirmation.",
+            "Orders placed on Sundays or public holidays may be processed on the next business day."
+          ]
+        },
+        {
+          "heading": "Delivery locations",
+          "body": [
+            "We aim to deliver across India, subject to serviceability of the delivery address by our logistics partners."
+          ]
+        },
+        {
+          "heading": "Shipping charges",
+          "body": [
+            "Applicable shipping charges, if any, will be displayed during checkout before payment.",
+            "Any applicable free-shipping offer will be communicated on the website."
+          ]
+        },
+        {
+          "heading": "Estimated delivery",
+          "body": [
+            "Estimated delivery timelines will be displayed during checkout wherever available. Actual delivery may vary depending on:",
+            {
+              "list": [
+                "Delivery location.",
+                "Courier partner availability.",
+                "Weather conditions.",
+                "Public holidays.",
+                "Operational or logistical delays."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Order tracking",
+          "body": [
+            "Once an order is dispatched, tracking information will be shared through the available communication channel, such as SMS, email or WhatsApp."
+          ]
+        },
+        {
+          "heading": "Incorrect address",
+          "body": [
+            "Customers are responsible for providing accurate delivery details.",
+            "Additional charges or delivery delays may arise if an address is incomplete or incorrect, subject to applicable law and the courier partner's terms."
+          ]
+        },
+        {
+          "heading": "Damaged packages",
+          "body": [
+            "If a package arrives visibly damaged or tampered with, please contact FABLO within 48 hours of receipt with photographs and your order ID."
+          ]
+        },
+        {
+          "heading": "Delivery issues",
+          "body": [
+            "If an order is delayed, marked delivered but not received, or otherwise encounters a delivery problem, please contact our support team.",
+            "We will coordinate with the logistics partner to investigate."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cookies",
+      "slug": "cookie-policy",
+      "navLabel": "Cookie Policy",
+      "title": "Cookie Policy",
+      "metaDescription": "How fablofoods.com uses cookies and similar technologies.",
+      "intro": [
+        "This Cookie Policy explains how {website}, operated by {legalName}, uses cookies and similar technologies. It should be read together with our Privacy Policy."
+      ],
+      "sections": [
+        {
+          "heading": "What are cookies?",
+          "body": [
+            "Cookies are small text files that a website saves on your device. Similar technologies, such as local storage and tracking pixels, work in a comparable way. They can remember your preferences, keep you signed in, or help a website understand how it is used."
+          ]
+        },
+        {
+          "heading": "Cookies we use today",
+          "body": [
+            "Our website does not currently set any cookies or use similar technologies on your device. Specifically, we do not use:",
+            {
+              "list": [
+                "Analytics or statistics cookies.",
+                "Advertising, marketing or retargeting cookies or pixels.",
+                "Social media tracking cookies.",
+                "Local storage to keep information about you."
+              ]
+            },
+            "Because we do not use non-essential cookies, we do not show a cookie consent banner."
+          ]
+        },
+        {
+          "heading": "Third-party services",
+          "body": [
+            "When you choose to order or contact us on WhatsApp, or open another external link, you leave our website. Those services may use their own cookies, which are governed by their own privacy and cookie policies.",
+            "Our website hosting provider may process technical information, such as your IP address, to deliver the website securely. This does not involve setting cookies on your device."
+          ]
+        },
+        {
+          "heading": "If this changes",
+          "body": [
+            "If we add online checkout, payments, analytics or other features in the future, they may require cookies. Before any non-essential cookie is used, we will update this policy and ask for your consent where required by law.",
+            "Strictly necessary cookies, such as those needed for a shopping cart or secure payment, may be used without consent because the website cannot work without them."
+          ]
+        },
+        {
+          "heading": "Managing cookies",
+          "body": [
+            "You can view, block or delete cookies at any time through your browser settings. Blocking strictly necessary cookies may affect how some websites work."
+          ]
+        }
+      ]
+    }
+  ]
+}

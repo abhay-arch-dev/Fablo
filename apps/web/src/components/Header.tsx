@@ -19,7 +19,7 @@ export function Header({ pastHero }: { pastHero: boolean }) {
   }, [open]);
 
   return (
-    <header className={`wrap${open || pastHero ? ' stuck' : ''}`}>
+    <header className={open || pastHero ? 'stuck' : undefined}>
       <a className="brand" href="#home" aria-label="FABLO home">
         <Logo alt="" />
       </a>

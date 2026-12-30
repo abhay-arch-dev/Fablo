@@ -42,7 +42,7 @@ export function Story() {
           {story.paragraphs.map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <WhatsAppButton link={story.button} className="text-link" />
+          <WhatsAppButton link={story.button} className="btn" />
         </div>
       </div>
     </section>

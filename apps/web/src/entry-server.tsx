@@ -1,14 +1,16 @@
 import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
-import { App } from './App';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { Root } from './Root';
 
-/** Renders the page to static HTML at build time (see scripts/prerender.mjs). */
-export function render(): string {
+export { legal } from './content/legal';
+
+/** Renders the page at `path` to static HTML at build time (see scripts/prerender.mjs). */
+export function render(path = '/'): string {
   return renderToString(
     <StrictMode>
       <ErrorBoundary>
-        <App />
+        <Root path={path} />
       </ErrorBoundary>
     </StrictMode>,
   );
