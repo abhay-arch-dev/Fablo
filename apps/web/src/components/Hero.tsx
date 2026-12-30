@@ -4,6 +4,7 @@ import { useVideo } from '@/hooks/useVideo';
 import { Player } from './Player';
 import { SmartLink, WhatsAppButton } from './SmartLink';
 import { Sparks, type SparksHandle } from './Sparks';
+import { VisuallyHidden } from './VisuallyHidden';
 
 interface Drag {
   x: number;
@@ -89,10 +90,16 @@ export function Hero() {
         <div className="hero-copy">
           <div className="eyebrow">{hero.eyebrow}</div>
           <h1>
+            <VisuallyHidden>{hero.h1Prefix}</VisuallyHidden>
             <span className="line"><span>{hero.titleLine1}</span></span>
             <span className="line"><span><em>{hero.titleLine2}</em></span></span>
           </h1>
           <p>{hero.text}</p>
+          <ul className="hero-claims" aria-label="Why FABLO">
+            {hero.claims.map((c) => (
+              <li key={c}>{c}</li>
+            ))}
+          </ul>
           <div className="actions">
             <WhatsAppButton link={hero.orderButton} />
             <SmartLink link={hero.primaryLink} className="text-link" />

@@ -22,7 +22,13 @@ function FlavourCard({ flavour, index }: { flavour: Flavour; index: number }) {
       <div className="flavor-copy">
         <small>{flavour.tag}</small>
         <h3>{flavour.name}</h3>
+        <p className="flavor-claims">{flavour.claims.join(' • ')}</p>
         <p>{flavour.text}</p>
+        <ul className="flavor-facts">
+          {flavour.facts.map((f) => (
+            <li key={f}>{f}</li>
+          ))}
+        </ul>
         <WhatsAppButton link={{ label: flavour.button, whatsapp: flavour.whatsapp }} />
       </div>
       <img

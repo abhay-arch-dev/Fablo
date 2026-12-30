@@ -1,29 +1,82 @@
 {
-  "contact": { "whatsappNumber": "+91 95034 76517", "email": "wecare@fablofoods.com", "emailSubject": "Hello FABLO", "website": "https://fablofoods.com", "fssaiLicence": "21526078003280" },
-  "meta": { "title": "FABLO Roasted Makhana — Cream & Onion and Himalayan Salt & Pepper", "description": "FABLO roasted makhana (fox nuts) in Cream & Onion and Himalayan Salt & Pepper. Crunchy, flavour-packed snacks roasted in olive oil. Order on WhatsApp." },
+  "contact": {
+    "whatsappNumber": "+91 86691 65867",
+    "email": "wecare@fablofoods.com",
+    "emailSubject": "Hello FABLO",
+    "website": "https://fablofoods.com",
+    "fssaiLicence": "21526078003280"
+  },
+  "meta": {
+    "title": "FABLO Roasted Makhana – Cream & Onion, Salt & Pepper",
+    "description": "Buy FABLO roasted makhana (fox nuts) online: Cream & Onion and Himalayan Salt & Pepper, roasted in olive oil. 50g packs at ₹149. Order on WhatsApp."
+  },
   "nav": [
-    { "label": "Our flavours", "href": "#snacks" },
-    { "label": "Our story", "href": "#story" },
-    { "label": "The FABLO way", "href": "#why" }
+    {
+      "label": "Our flavours",
+      "href": "#snacks"
+    },
+    {
+      "label": "Our story",
+      "href": "#story"
+    },
+    {
+      "label": "The FABLO way",
+      "href": "#why"
+    }
   ],
-  "headerCta": { "label": "Order now", "whatsapp": "Hi FABLO! I would like to place an order." },
+  "headerCta": {
+    "label": "Order now",
+    "whatsapp": "Hi FABLO! I would like to place an order."
+  },
   "hero": {
     "eyebrow": "A little fabulous in every bite",
     "titleLine1": "Snack happy.",
     "titleLine2": "Feel fabulous.",
     "text": "Meet your new favourite crunch. FABLO brings roasted makhana to your everyday moments—with bold flavour, a lighter feel, and a whole lot of joy.",
-    "orderButton": { "label": "Order on WhatsApp", "whatsapp": "Hi FABLO! I would like to place an order." },
-    "primaryLink": { "label": "Discover the crunch ↘", "href": "#snacks" },
-    "playerHint": "Drag the video or use the slider to scrub · Tap for a crunch"
+    "orderButton": {
+      "label": "Order on WhatsApp",
+      "whatsapp": "Hi FABLO! I would like to place an order."
+    },
+    "primaryLink": {
+      "label": "Discover the crunch ↘",
+      "href": "#snacks"
+    },
+    "claims": [
+      "Roasted in olive oil",
+      "Never fried",
+      "No palm oil"
+    ],
+    "playerHint": "Drag the video or use the slider to scrub · Tap for a crunch",
+    "h1Prefix": "FABLO Roasted Makhana: "
   },
   "videoChapters": [
-    { "label": "Salt & Pepper", "time": 2.95 },
-    { "label": "Cream & Onion", "time": 4.25 },
-    { "label": "The crunch", "time": 5.45 },
-    { "label": "Up close", "time": 6 },
-    { "label": "Both flavours", "time": 7.2 }
+    {
+      "label": "Salt & Pepper",
+      "time": 2.95
+    },
+    {
+      "label": "Cream & Onion",
+      "time": 4.25
+    },
+    {
+      "label": "The crunch",
+      "time": 5.45
+    },
+    {
+      "label": "Up close",
+      "time": 6
+    },
+    {
+      "label": "Both flavours",
+      "time": 7.2
+    }
   ],
-  "ticker": ["GOOD MOOD SNACKING", "CRUNCH INTO JOY", "MAKE EVERY MOMENT FABLO"],
+  "ticker": [
+    "GOOD MOOD SNACKING",
+    "CRUNCH INTO JOY",
+    "MAKE EVERY MOMENT FABLO",
+    "THE ULTIMATE CHAKNA"
+  ],
   "flavours": {
     "eyebrow": "Meet your flavour crush",
     "title": "One snack. A world of crunch.",
@@ -36,6 +89,14 @@
         "text": "A deliciously familiar flavour with a fabulous little crunch. Your movie-night, desk-time, anytime companion.",
         "image": "assets/images/cream-onion.jpg",
         "imageAlt": "FABLO Cream & Onion roasted makhana pack",
+        "claims": [
+          "Roasted in olive oil",
+          "Never fried"
+        ],
+        "facts": [
+          "50g",
+          "MRP ₹149"
+        ],
         "button": "Order on WhatsApp",
         "whatsapp": "Hi FABLO! I would like to order Cream & Onion roasted makhana."
       },
@@ -46,46 +107,294 @@
         "text": "Clean, classic and wonderfully crunchy. Sometimes, the simplest things are the most fabulous.",
         "image": "assets/images/salt-pepper.jpg",
         "imageAlt": "FABLO Himalayan Salt and Pepper roasted makhana pack",
+        "claims": [
+          "Roasted in olive oil",
+          "Never fried"
+        ],
+        "facts": [
+          "50g",
+          "MRP ₹149"
+        ],
         "button": "Order on WhatsApp",
         "whatsapp": "Hi FABLO! I would like to order Himalayan Salt & Pepper roasted makhana."
       }
     ]
   },
+  "highlights": {
+    "eyebrow": "What’s inside (and what isn’t)",
+    "title": "Crunch you can feel good about.",
+    "items": [
+      {
+        "icon": "🫒",
+        "title": "Roasted in olive oil",
+        "text": "Every batch is slow-roasted with olive oil."
+      },
+      {
+        "icon": "🔥",
+        "title": "Never fried",
+        "text": "Roasted, not deep-fried, for a lighter crunch."
+      },
+      {
+        "icon": "🌴",
+        "title": "No palm oil",
+        "text": "We leave palm oil out. Completely."
+      },
+      {
+        "icon": "0g",
+        "title": "0g trans fat",
+        "text": "Per serving, as stated on our pack."
+      }
+    ]
+  },
+  "comingSoon": {
+    "eyebrow": "Fresh from the roaster",
+    "title": "More flavours are on the way.",
+    "text": "We’re perfecting our next batch of FABLO flavours. Want to be the first to taste them?",
+    "items": [
+      {
+        "tag": "Flavour 03",
+        "title": "Something bold",
+        "text": "Our next flavour is being perfected.",
+        "image": "assets/images/cream-onion.jpg",
+        "hue": 140
+      },
+      {
+        "tag": "Flavour 04",
+        "title": "Something new",
+        "text": "Still a secret. Not for long.",
+        "image": "assets/images/salt-pepper.jpg",
+        "hue": 200
+      },
+      {
+        "tag": "Flavour 05",
+        "title": "You tell us",
+        "text": "Got a flavour wish? We’re listening.",
+        "image": "assets/images/cream-onion.jpg",
+        "hue": 260
+      }
+    ],
+    "badge": "Coming soon",
+    "button": {
+      "label": "Notify me on WhatsApp",
+      "whatsapp": "Hi FABLO! Please let me know when new flavours launch."
+    },
+    "imageAlt": "Blurred preview of an upcoming FABLO pack"
+  },
+  "moments": {
+    "eyebrow": "Why makhana?",
+    "title": "The seed with a story.",
+    "text": "Makhana, or fox nuts, are popped lotus seeds that India has loved for generations. FABLO gives them a fresh, flavourful twist.",
+    "benefits": [
+      {
+        "icon": "🪷",
+        "title": "Popped lotus seeds",
+        "text": "Makhana comes from the lotus plant and pops into a light, airy crunch."
+      },
+      {
+        "icon": "🌾",
+        "title": "Grown in India",
+        "text": "Most of the world’s makhana is harvested from the wetlands of Bihar."
+      },
+      {
+        "icon": "🌱",
+        "title": "Plant-based snacking",
+        "text": "A seed-based snack that fits right into everyday munching."
+      },
+      {
+        "icon": "🫒",
+        "title": "Roasted, not fried",
+        "text": "FABLO makhana is roasted in olive oil for a lighter feel."
+      }
+    ],
+    "momentsEyebrow": "Snack o’clock, any o’clock",
+    "momentsTitle": "A FABLO for every moment.",
+    "items": [
+      {
+        "icon": "☕",
+        "for": "Chai lovers",
+        "title": "4 PM chai break",
+        "text": "Swap the usual biscuit for a bowl of crunch with your evening chai.",
+        "pairing": "Himalayan Salt & Pepper",
+        "pairingText": "Clean, peppery crunch that loves a hot cup of chai.",
+        "whatsapp": "Hi FABLO! I would like to order Himalayan Salt & Pepper for my 4 pm chai break."
+      },
+      {
+        "icon": "💼",
+        "for": "Working professionals",
+        "title": "Desk-side munching",
+        "text": "A light snack to get you through back-to-back meetings.",
+        "pairing": "Himalayan Salt & Pepper",
+        "pairingText": "Simple and crisp, for snacking between calls.",
+        "whatsapp": "Hi FABLO! I would like to order Himalayan Salt & Pepper for my desk-side munching."
+      },
+      {
+        "icon": "🏋️",
+        "for": "Fitness folks",
+        "title": "In your gym bag",
+        "text": "A handy 50g pack for when hunger hits after a workout.",
+        "pairing": "Himalayan Salt & Pepper",
+        "pairingText": "A no-fuss, classic flavour to grab and go.",
+        "whatsapp": "Hi FABLO! I would like to order Himalayan Salt & Pepper for my in your gym bag."
+      },
+      {
+        "icon": "🎉",
+        "for": "Hosts & party people",
+        "title": "The ultimate chakna",
+        "text": "Bowls of Cream & Onion and Himalayan Salt & Pepper for game nights, house parties and long chats.",
+        "pairing": "Cream & Onion + Himalayan Salt & Pepper",
+        "pairingText": "Put out a bowl of each and let the debate begin.",
+        "whatsapp": "Hi FABLO! I would like to order Cream & Onion + Himalayan Salt & Pepper for my the ultimate chakna."
+      },
+      {
+        "icon": "🎬",
+        "for": "Binge-watchers",
+        "title": "Movie night",
+        "text": "Pop it, share it, crunch through the plot twists.",
+        "pairing": "Cream & Onion",
+        "pairingText": "Creamy, savoury and made for sharing on the couch.",
+        "whatsapp": "Hi FABLO! I would like to order Cream & Onion for my movie night."
+      },
+      {
+        "icon": "🎒",
+        "for": "Students & travellers",
+        "title": "On the go",
+        "text": "Easy to carry for college, road trips and long train rides.",
+        "pairing": "Cream & Onion",
+        "pairingText": "A crowd-pleaser flavour that travels well.",
+        "whatsapp": "Hi FABLO! I would like to order Cream & Onion for my on the go."
+      }
+    ],
+    "disclaimer": "General information about makhana, not medical or nutrition advice. See the pack label for FABLO ingredient and nutrition information.",
+    "button": {
+      "label": "Find your FABLO moment",
+      "whatsapp": "Hi FABLO! I would like to place an order."
+    },
+    "flipHint": "Tap to see the perfect pairing",
+    "pairingLabel": "Perfect pairing",
+    "orderLabel": "Order for this moment",
+    "flipBack": "Back"
+  },
   "story": {
     "artWord": "FABLO",
     "eyebrow": "The story of FABLO",
-    "titleLines": ["Fabulous is a feeling.", "Make it a habit."],
+    "titleLines": [
+      "Fabulous is a feeling.",
+      "Make it a habit."
+    ],
     "paragraphs": [
       "We believe the little things can make a day feel extraordinary. A pause between meetings. A shared laugh. A snack that hits just right.",
       "That’s why we’re bringing a fresh, flavourful spin to roasted makhana—so you can make room for more joyful moments, one satisfying crunch at a time."
     ],
-    "button": { "label": "Let’s make snack time fabulous", "whatsapp": "Hi FABLO! I would love to know more about your snacks." }
+    "button": {
+      "label": "Let’s make snack time fabulous",
+      "whatsapp": "Hi FABLO! I would love to know more about your snacks."
+    }
   },
   "values": {
     "eyebrow": "The FABLO way",
     "title": "Good crunch. Good energy.",
     "text": "We’re here to make snack time feel a little more considered—and a lot more fun.",
     "items": [
-      { "label": "01 / FLAVOUR FIRST", "title": "Never boring", "text": "We believe better snacking should be full of flavour, texture and personality." },
-      { "label": "02 / MADE FOR MOMENTS", "title": "Everyday fabulous", "text": "From a quick break to a catch-up with friends, FABLO belongs in the moments you love." },
-      { "label": "03 / THOUGHTFUL CRUNCH", "title": "Rooted in makhana", "text": "A modern take on a much-loved ingredient, made for curious snackers everywhere." }
+      {
+        "label": "01 / FLAVOUR FIRST",
+        "title": "Never boring",
+        "text": "We believe better snacking should be full of flavour, texture and personality."
+      },
+      {
+        "label": "02 / MADE FOR MOMENTS",
+        "title": "Everyday fabulous",
+        "text": "From a quick break to a catch-up with friends, FABLO belongs in the moments you love."
+      },
+      {
+        "label": "03 / THOUGHTFUL CRUNCH",
+        "title": "Rooted in makhana",
+        "text": "A modern take on a much-loved ingredient, made for curious snackers everywhere."
+      }
     ],
-    "button": { "label": "Ask us on WhatsApp", "whatsapp": "Hi FABLO! I have a question." }
+    "button": {
+      "label": "Ask us on WhatsApp",
+      "whatsapp": "Hi FABLO! I have a question."
+    }
+  },
+  "faq": {
+    "eyebrow": "Good questions",
+    "title": "Snack FAQs",
+    "text": "Everything you need to know before your first crunch.",
+    "items": [
+      {
+        "q": "What is makhana?",
+        "a": "Makhana, also called fox nuts, are the popped seeds of the lotus (Euryale fox) plant. FABLO roasts them and seasons them with bold flavours."
+      },
+      {
+        "q": "How is FABLO makhana made?",
+        "a": "Our makhana is roasted in olive oil, not deep-fried, then seasoned with our Cream & Onion or Himalayan Salt & Pepper flavours."
+      },
+      {
+        "q": "What pack sizes do you sell, and at what price?",
+        "a": "Each flavour comes in a 50g pack with an MRP of ₹149."
+      },
+      {
+        "q": "How long does a pack stay fresh?",
+        "a": "FABLO makhana has a shelf life of 12 months from manufacture. Check the best-before date on your pack, and store it in a cool, dry place. Once opened, close it tightly and finish it soon for the best crunch."
+      },
+      {
+        "q": "Where can I find ingredients, allergens and nutrition information?",
+        "a": "Always refer to the label printed on your pack for full ingredient, allergen and nutrition details."
+      },
+      {
+        "q": "How do I place an order?",
+        "a": "Message us on WhatsApp with the flavours and quantity you’d like, and we’ll take it from there."
+      },
+      {
+        "q": "How soon will my order ship?",
+        "a": "Orders are usually dispatched within 1–2 business days. See our Shipping Policy for details."
+      },
+      {
+        "q": "What if my pack arrives damaged or is the wrong flavour?",
+        "a": "Contact us within 48 hours of delivery with your order ID and photos, and we’ll make it right. See our Refund & Cancellation Policy for details."
+      }
+    ]
   },
   "connect": {
     "eyebrow": "Let’s talk FABLO",
     "title": "Have a fabulous idea?",
-    "textLines": ["Retail, partnerships, or just want to say hello?", "We’d love to hear from you."],
-    "contactButton": { "label": "Contact us on WhatsApp", "whatsapp": "Hi FABLO! I would like to get in touch about retail or partnerships." }
+    "textLines": [
+      "Retail, partnerships, or just want to say hello?",
+      "We’d love to hear from you."
+    ],
+    "contactButton": {
+      "label": "Contact us on WhatsApp",
+      "whatsapp": "Hi FABLO! I would like to get in touch about retail or partnerships."
+    }
   },
   "footer": {
     "copyright": "FABLO · A brand by Caramov Consumer Products",
     "links": [
-      { "label": "Flavours", "href": "#snacks" },
-      { "label": "Our story", "href": "#story" },
-      { "label": "WhatsApp us", "whatsapp": "Hi FABLO! I would like to get in touch." },
-      { "label": "fablofoods.com", "href": "https://fablofoods.com" }
+      {
+        "label": "Flavours",
+        "href": "/#snacks"
+      },
+      {
+        "label": "Our story",
+        "href": "/#story"
+      },
+      {
+        "label": "WhatsApp us",
+        "whatsapp": "Hi FABLO! I would like to get in touch."
+      },
+      {
+        "label": "fablofoods.com",
+        "href": "https://fablofoods.com"
+      }
     ]
   },
-  "floatingButton": { "label": "Order on WhatsApp", "whatsapp": "Hi FABLO! I would like to place an order." }
+  "floatingButton": {
+    "label": "Order on WhatsApp",
+    "whatsapp": "Hi FABLO! I would like to place an order."
+  },
+  "product": {
+    "priceINR": 149,
+    "netWeight": "50g",
+    "brand": "FABLO"
+  }
 }

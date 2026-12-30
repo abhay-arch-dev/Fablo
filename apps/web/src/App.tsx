@@ -1,11 +1,15 @@
 import { useEffect } from 'react';
+import { ComingSoon } from '@/components/ComingSoon';
 import { Connect } from '@/components/Connect';
+import { Faq } from '@/components/Faq';
 import { Film } from '@/components/Film';
 import { Flavours } from '@/components/Flavours';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
+import { Highlights } from '@/components/Highlights';
 import { Story } from '@/components/Story';
+import { Moments } from '@/components/Moments';
 import { Ticker } from '@/components/Ticker';
 import { Values } from '@/components/Values';
 import { WhatsAppFab } from '@/components/WhatsAppFab';
@@ -40,9 +44,13 @@ export function App() {
       <main id="main" tabIndex={-1}>
         <Hero />
         <Ticker />
+        <Highlights />
         <Flavours />
+        <ComingSoon />
+        <Moments />
         <Story />
         <Values />
+        <Faq />
         <Connect />
       </main>
       <Footer />

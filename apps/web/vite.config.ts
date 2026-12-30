@@ -8,17 +8,29 @@ import { defineConfig } from 'vitest/config';
 interface SiteMeta {
   contact: { website: string; email: string; whatsappNumber: string };
   meta: { title: string; description: string };
+  product: { priceINR: number; netWeight: string; brand: string };
+  flavours: { items: { name: string; text: string; image: string }[] };
+  faq: { items: { q: string; a: string }[] };
+}
+
+interface LegalMeta {
+  company: {
+    legalName: string;
+    postalAddress: { street: string; city: string; region: string; postalCode: string; country: string };
+  };
 }
 
 const content = JSON.parse(
   readFileSync(new URL('./src/content/content.json', import.meta.url), 'utf8'),
 ) as SiteMeta;
 
+const legal = JSON.parse(readFileSync(new URL('./src/content/legal.json', import.meta.url), 'utf8')) as LegalMeta;
+
 const siteUrl = content.contact.website.replace(/\/$/, '');
 
 /**
  * schema.org structured data so Google understands the brand and site.
- * Add Product entries (with offers.price in INR) once MRPs are published — Google rejects Products without them.
+ * Products come from content.json flavours + product (MRP); the FAQ from content.json faq.
  */
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -27,7 +39,16 @@ const jsonLd = {
       '@type': 'Organization',
       '@id': `${siteUrl}/#organization`,
       name: 'FABLO',
+      legalName: legal.company.legalName,
       url: `${siteUrl}/`,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: legal.company.postalAddress.street,
+        addressLocality: legal.company.postalAddress.city,
+        addressRegion: legal.company.postalAddress.region,
+        postalCode: legal.company.postalAddress.postalCode,
+        addressCountry: legal.company.postalAddress.country,
+      },
       logo: `${siteUrl}/assets/images/fablo-logo.png`,
       email: content.contact.email,
       contactPoint: {
@@ -46,6 +67,31 @@ const jsonLd = {
       url: `${siteUrl}/`,
       inLanguage: 'en-IN',
       publisher: { '@id': `${siteUrl}/#organization` },
+    },
+    ...content.flavours.items.map((f) => ({
+      '@type': 'Product',
+      name: `${content.product.brand} ${f.name} Roasted Makhana – ${content.product.netWeight}`,
+      description: f.text,
+      image: `${siteUrl}/${f.image}`,
+      brand: { '@type': 'Brand', name: content.product.brand },
+      category: 'Roasted makhana (fox nuts)',
+      offers: {
+        '@type': 'Offer',
+        price: content.product.priceINR.toFixed(2),
+        priceCurrency: 'INR',
+        availability: 'https://schema.org/InStock',
+        url: `${siteUrl}/#snacks`,
+        seller: { '@id': `${siteUrl}/#organization` },
+      },
+    })),
+    {
+      '@type': 'FAQPage',
+      '@id': `${siteUrl}/#faq`,
+      mainEntity: content.faq.items.map((i) => ({
+        '@type': 'Question',
+        name: i.q,
+        acceptedAnswer: { '@type': 'Answer', text: i.a },
+      })),
     },
   ],
 };
