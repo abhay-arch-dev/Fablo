@@ -42,9 +42,9 @@
       "href": "#snacks"
     },
     "claims": [
-      "Roasted in olive oil",
-      "Never fried",
-      "No palm oil"
+      "Roasted in olive oil, not fried",
+      "No palm oil",
+      "Light & airy crunch"
     ],
     "playerHint": "Drag the video or use the slider to scrub · Tap for a crunch",
     "h1Prefix": "FABLO Roasted Makhana: "
@@ -90,8 +90,7 @@
         "image": "assets/images/cream-onion.jpg",
         "imageAlt": "FABLO Cream & Onion roasted makhana pack",
         "claims": [
-          "Roasted in olive oil",
-          "Never fried"
+          "Roasted in olive oil, not fried"
         ],
         "facts": [
           "50g",
@@ -108,8 +107,7 @@
         "image": "assets/images/salt-pepper.jpg",
         "imageAlt": "FABLO Himalayan Salt and Pepper roasted makhana pack",
         "claims": [
-          "Roasted in olive oil",
-          "Never fried"
+          "Roasted in olive oil, not fried"
         ],
         "facts": [
           "50g",
@@ -127,12 +125,12 @@
       {
         "icon": "🫒",
         "title": "Roasted in olive oil",
-        "text": "Every batch is slow-roasted with olive oil."
+        "text": "Every batch is roasted with olive oil, never deep-fried."
       },
       {
-        "icon": "🔥",
-        "title": "Never fried",
-        "text": "Roasted, not deep-fried, for a lighter crunch."
+        "icon": "🫧",
+        "title": "Light & airy",
+        "text": "Popped lotus seeds with a crunch that never feels heavy."
       },
       {
         "icon": "🌴",
