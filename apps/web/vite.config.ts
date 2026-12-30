@@ -122,6 +122,8 @@ function siteHtml(): Plugin {
             "default-src 'self'",
             `script-src 'self' ${hashes.join(' ')}`,
             "style-src 'self'",
+            // Pre-rendered HTML carries style="" attributes (filters, animation delays); allow those only, not <style>.
+            "style-src-attr 'unsafe-inline'",
             "font-src 'self' data:",
             "img-src 'self' data:",
             "media-src 'self'",
